@@ -233,3 +233,6 @@ dialog::backdrop { background: rgba(4, 8, 4, .76); backdrop-filter: blur(5px); }
   100% { opacity: 0; transform: scale(.88); max-width: 0; margin: 0; padding-inline: 0; border-width: 0; gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .annotation.is-removing { animation-duration: 1ms; } }
+
+/* Nieve navideña decorativa: por debajo del dock y sin capturar el puntero. */
+.snow-layer { position: fixed; z-index: 5; inset: 0; width: 100%; height: 100%; pointer-events: none; }
